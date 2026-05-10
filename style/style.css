@@ -1,0 +1,112 @@
+html {
+    scroll-behavior: smooth;
+}
+
+body{
+    background-color: #161F25;
+    padding: 0;
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+
+@media screen and (max-width: 768px) {
+        body {
+        overflow-x: hidden; 
+    }
+
+    
+    .container {
+        flex-direction: column; 
+        padding: 15px 0;
+        text-align: center;
+    }
+
+    .logo{
+        display: flex;
+        justify-content: center;
+        text-align: center;
+        align-items: center;
+    }
+
+    .nav-item {
+        margin-top: 15px;
+        flex-wrap: wrap; 
+        justify-content: center;
+        text-align: center;
+        gap: 10px;
+    }
+
+    .nav-item a {
+        margin-right: 15px; 
+        font-size: 14px;
+    }
+
+    .logo {
+        margin-left: 0; 
+    }
+
+    
+    .hero h1 {
+        font-size: 28px !important; 
+    }
+
+    .hero p {
+        font-size: 16px !important;
+        padding: 0 20px;
+    }
+
+    
+    .home-grid-container, 
+    .recipes-grid-container,
+    .values-grid {
+        grid-template-columns: 1fr; 
+        padding: 0 20px 40px;
+        gap: 25px;
+    }
+
+    
+    .product-card, 
+    .recipe-detail-card,
+    .story-section {
+        flex-direction: column !important; 
+        height: auto !important; 
+    }
+
+    .product-image-section, 
+    .recipe-header,
+    .story-image {
+        height: 250px !important; /
+    }
+
+    .product-info-section,
+    .recipe-body,
+    .story-text {
+        padding: 20px !important;
+        display: block !important; 
+    }
+
+   
+    .main-footer {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+        padding: 20px;
+    }
+
+    .footer-right {
+        justify-content: center;
+    }
+
+    .background-img {
+        height: auto;
+        padding: 60px 20px;
+    }
+
+    form {
+        width: 50%;
+    }
+}
+
+

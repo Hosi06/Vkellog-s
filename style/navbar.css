@@ -1,0 +1,31 @@
+.container{
+    display: flex;
+    color: rgb(0, 0, 0);
+    background-color: antiquewhite;
+    align-items: center;
+    justify-content: space-between;
+    padding: 5px;
+}
+
+.container p{
+    font-weight: bold;
+}
+
+.logo{
+    margin-left: 30px;
+}
+
+.nav-item{
+    display: flex;
+}
+
+.nav-item a{
+    color: black;
+    margin-right: 50px;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.nav-item a:hover{
+    color: rgb(155, 149, 149);
+}
